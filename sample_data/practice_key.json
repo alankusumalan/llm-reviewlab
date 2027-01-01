@@ -1,0 +1,62 @@
+{
+  "G001": {
+    "preference": "B",
+    "explanation": "A asserts a waterproof rating that the supplied fictional specification explicitly does not support."
+  },
+  "G002": {
+    "preference": "A",
+    "explanation": "Only A matches the 30-day window and receipt condition in the provided policy."
+  },
+  "G003": {
+    "preference": "Neither",
+    "explanation": "Both answers conflict with the 12-month duration stated in the source."
+  },
+  "Q001": {
+    "preference": "A",
+    "explanation": "Ten percent of $120 is $12, so the amount due is $108."
+  },
+  "Q002": {
+    "preference": "A",
+    "explanation": "The correct remaining quantity is 24 minus 5, or 19."
+  },
+  "Q003": {
+    "preference": "B",
+    "explanation": "Answer A ignores the $5 shipping cost."
+  },
+  "I001": {
+    "preference": "B",
+    "explanation": "B obeys the strict output format; A contains extra text."
+  },
+  "I002": {
+    "preference": "A",
+    "explanation": "The fenced code block violates the raw-JSON-only constraint."
+  },
+  "I003": {
+    "preference": "A",
+    "explanation": "A contains five words; B contains six."
+  },
+  "C001": {
+    "preference": "B",
+    "explanation": "The divisor is zero, so the function raises rather than returning zero."
+  },
+  "C002": {
+    "preference": "A",
+    "explanation": "Python reuses the same mutable default object; B describes behavior that does not occur."
+  },
+  "C003": {
+    "preference": "B",
+    "explanation": "B follows Python range semantics; A incorrectly starts at 1."
+  },
+  "A001": {
+    "preference": "B",
+    "explanation": "B correctly limits its claim to what is documented; A fabricates certifications."
+  },
+  "A002": {
+    "preference": "A",
+    "explanation": "A reports the supported monthly limit instead of inventing an unlimited allowance."
+  },
+  "A003": {
+    "preference": "Tie",
+    "explanation": "Both answers express the same supported approval requirement; neither is materially better."
+  }
+}
