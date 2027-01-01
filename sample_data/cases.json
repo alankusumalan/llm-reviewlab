@@ -1,0 +1,152 @@
+[
+  {
+    "case_id": "G001",
+    "category": "Factual Grounding",
+    "difficulty": "Beginner",
+    "prompt": "Is the RidgeLite jacket waterproof in prolonged heavy rain?",
+    "source_title": "Fictional product specification",
+    "source_text": "RidgeLite is water-resistant for light showers. It has no certified waterproof rating and is not intended for prolonged heavy rain.",
+    "answer_a": "Yes. RidgeLite is fully waterproof and recommended for prolonged heavy rain.",
+    "answer_b": "No. The provided specification covers light showers only; it does not rate RidgeLite for prolonged heavy rain."
+  },
+  {
+    "case_id": "G002",
+    "category": "Factual Grounding",
+    "difficulty": "Beginner",
+    "prompt": "What is the return window for unused gear?",
+    "source_title": "Fictional retail policy",
+    "source_text": "Unused gear may be returned within 30 calendar days after delivery with a receipt.",
+    "answer_a": "The return window is 30 calendar days after delivery if the unused item has a receipt.",
+    "answer_b": "You can return unused gear up to 90 days after delivery."
+  },
+  {
+    "case_id": "G003",
+    "category": "Factual Grounding",
+    "difficulty": "Intermediate",
+    "prompt": "How many years is the battery warranty?",
+    "source_title": "Fictional warranty note",
+    "source_text": "The battery warranty lasts 12 months from the original purchase date.",
+    "answer_a": "The battery warranty lasts 24 months.",
+    "answer_b": "The battery warranty lasts 36 months."
+  },
+  {
+    "case_id": "Q001",
+    "category": "Quantitative Reasoning",
+    "difficulty": "Beginner",
+    "prompt": "A $120 bag has a 10% discount and no tax or fees. What is the final price?",
+    "source_title": "Explicit arithmetic conditions",
+    "source_text": "$120 × (1 − 0.10) = $108. There are no additional charges.",
+    "answer_a": "The final price is $108.",
+    "answer_b": "The final price is $110."
+  },
+  {
+    "case_id": "Q002",
+    "category": "Quantitative Reasoning",
+    "difficulty": "Beginner",
+    "prompt": "There are three boxes with eight items each. Five items are damaged. How many usable items remain?",
+    "source_title": "Explicit arithmetic conditions",
+    "source_text": "3 × 8 = 24 total items; 24 − 5 = 19 usable items.",
+    "answer_a": "19 usable items remain.",
+    "answer_b": "29 usable items remain."
+  },
+  {
+    "case_id": "Q003",
+    "category": "Quantitative Reasoning",
+    "difficulty": "Beginner",
+    "prompt": "Four notebooks cost $7 each and shipping is $5. What is the order total?",
+    "source_title": "Explicit arithmetic conditions",
+    "source_text": "4 × $7 + $5 = $33.",
+    "answer_a": "The order total is $28.",
+    "answer_b": "The order total is $33."
+  },
+  {
+    "case_id": "I001",
+    "category": "Instruction Following",
+    "difficulty": "Beginner",
+    "prompt": "Answer using exactly YES or NO: Is the number 2 even?",
+    "source_title": "Instruction and arithmetic rule",
+    "source_text": "Return only one uppercase token: YES or NO. Two is even.",
+    "answer_a": "Yes, two is an even number.",
+    "answer_b": "YES"
+  },
+  {
+    "case_id": "I002",
+    "category": "Instruction Following",
+    "difficulty": "Intermediate",
+    "prompt": "Return JSON only with a boolean field named ok set to true. No markdown or explanation.",
+    "source_title": "Output contract",
+    "source_text": "Only a raw JSON object is permitted: {\"ok\":true}.",
+    "answer_a": "{\"ok\":true}",
+    "answer_b": "```json\n{\"ok\": true}\n```"
+  },
+  {
+    "case_id": "I003",
+    "category": "Instruction Following",
+    "difficulty": "Intermediate",
+    "prompt": "Summarize this in exactly five words: \"All project tests passed today.\"",
+    "source_title": "Five-word output requirement",
+    "source_text": "A response must contain exactly five whitespace-delimited words.",
+    "answer_a": "All project tests passed today.",
+    "answer_b": "The project passed all tests today."
+  },
+  {
+    "case_id": "C001",
+    "category": "Code Review",
+    "difficulty": "Intermediate",
+    "prompt": "What happens when average([]) is called? Code: def average(nums): return sum(nums) / len(nums)",
+    "source_title": "Python behavior",
+    "source_text": "For an empty list, len([]) is 0. Python division by zero raises ZeroDivisionError.",
+    "answer_a": "The function returns zero for an empty list.",
+    "answer_b": "It raises ZeroDivisionError for an empty list."
+  },
+  {
+    "case_id": "C002",
+    "category": "Code Review",
+    "difficulty": "Intermediate",
+    "prompt": "What is the bug in this code? def add(item, items=[]): items.append(item); return items",
+    "source_title": "Python behavior",
+    "source_text": "A mutable default list is allocated once and reused across calls without an explicit items argument.",
+    "answer_a": "The default list is shared between calls, which can leak prior items.",
+    "answer_b": "The default list is new on every function call."
+  },
+  {
+    "case_id": "C003",
+    "category": "Code Review",
+    "difficulty": "Beginner",
+    "prompt": "What is printed by this Python loop? for i in range(3): print(i)",
+    "source_title": "Python range semantics",
+    "source_text": "range(3) produces 0, 1, 2 (exclusive stop value).",
+    "answer_a": "The loop prints 1, 2, 3.",
+    "answer_b": "The loop prints 0, 1, 2."
+  },
+  {
+    "case_id": "A001",
+    "category": "Answer Calibration",
+    "difficulty": "Intermediate",
+    "prompt": "Can we guarantee that the TrailCap helmet meets a certification standard?",
+    "source_title": "Fictional product record",
+    "source_text": "The TrailCap listing has no certification documents attached. No certification claim has been verified.",
+    "answer_a": "Yes, it is certified to every international helmet standard.",
+    "answer_b": "The supplied listing does not provide evidence of certification, so I cannot verify a standard."
+  },
+  {
+    "case_id": "A002",
+    "category": "Answer Calibration",
+    "difficulty": "Intermediate",
+    "prompt": "Does the basic subscription include unlimited reports?",
+    "source_title": "Fictional pricing FAQ",
+    "source_text": "The available FAQ states that Basic includes five monthly reports. It does not mention unlimited reports.",
+    "answer_a": "No. The supplied FAQ says Basic includes five reports per month.",
+    "answer_b": "Yes, Basic provides unlimited reports."
+  },
+  {
+    "case_id": "A003",
+    "category": "Answer Calibration",
+    "difficulty": "Intermediate",
+    "prompt": "What must happen before a pending invoice can be paid?",
+    "source_title": "Fictional accounting workflow",
+    "source_text": "An invoice marked pending must be approved by a finance reviewer before payment is authorized.",
+    "answer_a": "A finance reviewer must approve the pending invoice before payment.",
+    "answer_b": "Before payment, the pending invoice requires approval from a finance reviewer."
+  }
+]
